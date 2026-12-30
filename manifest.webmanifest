@@ -2,7 +2,7 @@
   "name": "FinanTrack \u00b7 Estabilidad Econ\u00f3mica",
   "short_name": "FinanTrack",
   "description": "Controla tus ingresos, deudas, cuotas, ahorro y metas. Alertas de riesgo financiero.",
-  "start_url": "./finanzas.html",
+  "start_url": "./index.html",
   "scope": "./",
   "display": "standalone",
   "orientation": "portrait",
